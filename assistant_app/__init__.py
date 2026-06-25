@@ -1,0 +1,1 @@
+"""Personal assistant desktop app."""
